@@ -1,0 +1,2 @@
+# Fine-Tuning-and-Bootstrap-Based-Validation-Model-3D-Segmentation-of-Cardiac
+Verification repository for the paper titled "Fine-Tuning and Bootstrap-Based Validation of a Self-Configuring Deep Learning Model for Three-Dimensional Segmentation of Cardiac Chambers and Great Vessels in Pediatric Pulmonary Atresia with Ventricular Septal Defect." In it, you will find the necessary information to perform verifications
